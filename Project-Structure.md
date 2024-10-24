@@ -1,6 +1,8 @@
 `
 my_bot_project/
+
 │
+
 ├── modules
 │   ├── module1/
 │   │   ├── __init__.py
