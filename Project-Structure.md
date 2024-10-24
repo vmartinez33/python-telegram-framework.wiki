@@ -1,3 +1,4 @@
+`
 my_bot_project/
 │
 ├── modules
@@ -20,3 +21,4 @@ my_bot_project/
 ├── settings.py
 │
 └── manage.py
+`
