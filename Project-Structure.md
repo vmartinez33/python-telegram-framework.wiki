@@ -1,9 +1,6 @@
-`
 my_bot_project/
-
 │
-
-├── modules
+├── modules/
 │   ├── module1/
 │   │   ├── __init__.py
 │   │   ├── handlers.py
@@ -23,4 +20,3 @@ my_bot_project/
 ├── settings.py
 │
 └── manage.py
-`
